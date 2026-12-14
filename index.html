@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="Personal portfolio of John Alfred A. Bonite, an Information Technology student."
+    />
+
+    <title>John Alfred A. Bonite | Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <!-- Loading Message -->
+    <div id="loading" role="status">Loading portfolio...</div>
+
+    <!-- Error Message -->
+    <div id="error-message" role="alert" hidden>
+      Unable to load portfolio information. Please refresh the page.
+    </div>
+
+    <!-- Website Header -->
+    <header class="header">
+      <nav class="navbar container" aria-label="Main navigation">
+        <a href="#home" class="logo">
+          <span class="logo-mark">JB.</span>
+          <span class="logo-text">Portfolio</span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Toggle navigation"
+          aria-expanded="false"
+          aria-controls="nav-menu"
+        >
+          ☰
+        </button>
+
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+
+        <button
+          id="theme-toggle"
+          class="theme-toggle"
+          type="button"
+          aria-label="Toggle dark and light mode"
+        >
+          ☀
+        </button>
+      </nav>
+    </header>
+
+    <!-- Main Website Content -->
+    <main>
+      <!-- Home Section -->
+      <section id="home" class="hero section">
+        <div class="container hero-container">
+          <div class="hero-content" id="hero-content">
+            <!-- Personal information generated from JSON -->
+          </div>
+
+          <div class="hero-image" id="hero-image">
+            <!-- Profile image generated from JSON -->
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section id="about" class="section">
+        <div class="container">
+          <div class="section-heading">
+            <p class="section-subtitle">GET TO KNOW ME</p>
+            <h2>About Me</h2>
+          </div>
+
+          <div id="about-content" class="about-content">
+            <!-- About information generated from JSON -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills Section -->
+      <section id="skills" class="section">
+        <div class="container">
+          <div class="section-heading">
+            <p class="section-subtitle">MY EXPERTISE</p>
+            <h2>My Skills</h2>
+          </div>
+
+          <div id="skills-container" class="skills-grid">
+            <!-- Skills generated from JSON -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects Section -->
+      <section id="projects" class="section">
+        <div class="container">
+          <div class="section-heading">
+            <p class="section-subtitle">MY RECENT WORK</p>
+            <h2>Featured Projects</h2>
+          </div>
+
+          <div class="project-controls">
+            <label for="project-filter">Filter projects:</label>
+
+            <select id="project-filter">
+              <option value="all">All Projects</option>
+            </select>
+          </div>
+
+          <div id="projects-container" class="projects-grid">
+            <!-- Projects generated from JSON -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Education Section -->
+      <section id="education" class="section">
+        <div class="container">
+          <div class="section-heading">
+            <p class="section-subtitle">MY ACADEMIC BACKGROUND</p>
+            <h2>Education</h2>
+          </div>
+
+          <div id="education-container" class="education-container">
+            <!-- Education generated from JSON -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="section">
+        <div class="container">
+          <div class="section-heading">
+            <p class="section-subtitle">LET'S CONNECT</p>
+            <h2>Contact Me</h2>
+          </div>
+
+          <div id="contact-content" class="contact-content">
+            <!-- Contact information generated from JSON -->
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Website Footer -->
+    <footer class="footer">
+      <div class="container footer-container">
+        <div id="footer-content">
+          <!-- Footer information generated from JSON -->
+        </div>
+
+        <div id="footer-socials" class="footer-socials">
+          <!-- Social links generated from JSON -->
+        </div>
+      </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button
+      id="back-to-top"
+      class="back-to-top"
+      type="button"
+      aria-label="Back to top"
+    >
+      ↑
+    </button>
+
+    <!-- External JavaScript -->
+    <script src="js/script.js" defer></script>
+  </body>
+</html>
