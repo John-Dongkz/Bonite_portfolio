@@ -1,0 +1,109 @@
+
+{
+  "personalInfo": {
+    "fullName": "John Alfred A. Bonite",
+    "title": "BS Information Technology Student",
+    "tagline": "An aspiring IT professional passionate about technology, programming, and web development.",
+    "profileImage": "images/profile.jpg"
+  },
+  "about": {
+    "intro": "Hello! I am John Alfred A. Bonite, a third-year BS Information Technology student at Caraga State University.",
+    "background": "I am an Information Technology student who is continuously developing my knowledge and skills in programming, web development, database management, and other areas of technology. Through my academic activities and projects, I gain practical experience in applying what I have learned to create useful solutions.",
+    "interests": [
+      "Web Development",
+      "Programming",
+      "Database Management",
+      "Technology and Innovation",
+      "Learning New Technologies"
+    ],
+    "goals": "My goal is to become a skilled IT professional by continuously improving my technical abilities, gaining practical experience, and creating applications that can help solve real-world problems."
+  },
+  "socialLinks": [
+    {
+      "platform": "GitHub",
+      "url": "https://github.com/John-Dongkz"
+    },
+    {
+      "platform": "Facebook",
+      "url": "https://www.facebook.com/johnalfred.almeronbonite"
+    }
+  ],
+  "skills": [
+    {
+      "category": "Programming",
+      "items": [
+        "JavaScript",
+        "HTML5",
+        "CSS3",
+        "Vue.js"
+      ]
+    },
+    {
+      "category": "Web Development",
+      "items": [
+        "Vue.js",
+        "Nuxt.js",
+        "Responsive Web Design"
+      ]
+    },
+    {
+      "category": "Database Management",
+      "items": [
+        "PostgreSQL",
+        "SQL Queries",
+        "Database Design"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "school": "Caraga State University",
+      "degree": "Bachelor of Science in Information Technology",
+      "year": "Third Year",
+      "description": "Currently pursuing a Bachelor of Science in Information Technology at Caraga State University."
+    }
+  ],
+  "projects": [
+    {
+      "title": "Personal Profile Website",
+      "description": "A personal profile website designed to introduce myself and showcase my personal background, educational information, technical skills, interests, and projects. It provides visitors with an overview of my journey as an Information Technology student.",
+      "image": "images/project1.jpg",
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Vue.js",
+        "Nuxt.js"
+      ],
+      "category": "Web Development",
+      "link": "#"
+    },
+    {
+      "title": "JavaScript Calculator",
+      "description": "A simple calculator application that performs basic arithmetic operations such as addition, subtraction, multiplication, and division. It demonstrates the use of JavaScript variables, functions, event handling, conditional statements, arithmetic operators, and DOM manipulation.",
+      "image": "images/project2.jpg",
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "JavaScript"
+      ],
+      "category": "Programming",
+      "link": "#"
+    },
+    {
+      "title": "Parking Management System",
+      "description": "A parking management application designed to support the organization and management of parking-related information. The project applies information technology concepts to a practical system development scenario.",
+      "image": "images/project3.jpg",
+      "technologies": [],
+      "category": "System Development",
+      "link": "#"
+    }
+  ],
+  "contact": {
+    "email": "bonitejohn22@gmail.com",
+    "message": "Have a question, collaboration idea, or opportunity? Feel free to contact me through email or connect with me on my social media accounts. I would be glad to hear from you!"
+  },
+  "footer": {
+    "copyright": "© 2026 John Alfred A. Bonite. All Rights Reserved."
+  }
+}
